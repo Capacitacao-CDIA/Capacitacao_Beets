@@ -32,5 +32,5 @@ class Extracao(BaseModel):
 def extrair_com_gemini(transcricao: str) -> Extracao:
     from langchain_google_genai import ChatGoogleGenerativeAI
 
-    modelo = ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"), temperature=0)
+    modelo = ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"))
     return modelo.with_structured_output(Extracao).invoke(PROMPT.format(transcricao=transcricao))
