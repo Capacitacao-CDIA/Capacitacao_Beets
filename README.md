@@ -31,7 +31,7 @@ Requisitos atendidos: state próprio, 5 nós, aresta condicional, 2 tools. Bônu
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env   # coloque sua GOOGLE_API_KEY (gratuita)
-python main.py transcricoes/reuniao_site.txt
+python main.py transcricoes/teste1.txt
 ```
 Os resultados saem em `saidas/<nome>_tarefas.csv` e `saidas/<nome>_resumo.md`.
 
