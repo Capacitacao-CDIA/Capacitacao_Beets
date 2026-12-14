@@ -1,4 +1,4 @@
-"""CLI: python main.py transcricoes/reuniao_site.txt"""
+"""CLI: python main.py transcricoes/teste1.txt"""
 import sys
 from pathlib import Path
 
