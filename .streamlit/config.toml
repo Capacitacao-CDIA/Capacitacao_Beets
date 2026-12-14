@@ -1,0 +1,9 @@
+# Cores base da interface (o resto do visual está no estilo.css)
+[theme]
+base = "light"
+primaryColor = "#15233F"
+backgroundColor = "#F3F4F6"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#15233F"
+borderColor = "#D5DAE1"
+showWidgetBorder = true

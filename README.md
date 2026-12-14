@@ -33,6 +33,12 @@ pip install -r requirements.txt
 cp .env.example .env   # coloque sua GOOGLE_API_KEY (gratuita)
 python main.py transcricoes/teste1.txt
 ```
+Ou, pela interface no navegador:
+```bash
+streamlit run app.py
+```
+Lá você envia a transcrição, responde o que faltar e baixa a planilha e o resumo.
+
 Os resultados saem em `saidas/<nome>_tarefas.csv` e `saidas/<nome>_resumo.md`.
 
 Testes (não precisam de chave, usam uma IA falsa):
@@ -42,7 +48,8 @@ pytest
 
 ## Estrutura
 ```
-main.py              CLI
+main.py              CLI (terminal)
+app.py               interface no navegador (Streamlit)
 src/agente/          state, nós, tools, llm e grafo
 transcricoes/        reuniões de exemplo
 tests/               testes do grafo
