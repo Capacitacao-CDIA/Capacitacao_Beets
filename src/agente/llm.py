@@ -11,7 +11,7 @@ Extraia:
 
 Regras:
 - Se o responsável ou o prazo NÃO foram ditos, deixe o campo vazio (null). Nunca invente.
-- Use o nome da pessoa como aparece no texto. Mantenha o prazo como foi dito ("sexta", "dia 10").
+- Use o nome da pessoa como aparece no texto. Mantenha o prazo como foi dito ("sexta", "dia 10"). Se a pessoa disser "amanhã" e logo depois corrigir com um dia da semana ou data, use o dia da semana/data.
 
 Transcrição:
 {transcricao}

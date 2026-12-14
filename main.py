@@ -1,5 +1,6 @@
 """CLI: python main.py transcricoes/reuniao_site.txt"""
 import sys
+from pathlib import Path
 
 from dotenv import load_dotenv
 from langgraph.types import Command
@@ -23,6 +24,8 @@ def perguntar_no_terminal(perguntas: list[dict]) -> list[dict]:
 
 def main(caminho: str) -> None:
     load_dotenv()
+    if not Path(caminho).exists():
+        sys.exit(f"Arquivo não encontrado: {caminho}\nColoque a transcrição em transcricoes/ e use o caminho a partir da pasta do projeto.")
     app = construir_grafo()
     config = {"configurable": {"thread_id": caminho}}
 
